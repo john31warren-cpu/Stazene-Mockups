@@ -13,7 +13,7 @@
 ## Spuštění
 
 ```bash
-cd c2o-mockup-downloader
+cd Stazene-Mockups
 source .venv/bin/activate
 python c2o_download_mockups.py --products products.txt --out downloads --headed --limit 1
 ```
