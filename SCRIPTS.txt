@@ -1,0 +1,14 @@
+# Stahování mockupů (Clothes2order)
+
+cd "/Users/petrdvoriak/jak stahovat FOTO"
+source .venv/bin/activate
+python c2o_download_mockups.py --products products.txt --out downloads --headed
+
+# Jen vyzkoušet 1 produkt:
+# python c2o_download_mockups.py --products products.txt --out downloads --headed --limit 1
+
+# Bez mazání košíku po produktu (ladění):
+# python c2o_download_mockups.py --products products.txt --out downloads --headed --skip-basket-clear-after-product
+
+# Statistiky:
+# python stats_downloads.py

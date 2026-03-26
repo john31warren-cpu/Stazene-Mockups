@@ -1,0 +1,6 @@
+# Jedna položka = jeden produkt: buď plná URL na clothes2order.com,
+# nebo přesný text do vyhledávání (jako na webu).
+# Řádky začínající # a prázdné řádky se ignorují.
+
+https://www.clothes2order.com/products/premier-colours-2-in-1-apron
+# Premier 'Colours' 3 Pocket Apron
