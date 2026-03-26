@@ -12,3 +12,8 @@ python c2o_download_mockups.py --products products.txt --out downloads --headed
 
 # Statistiky:
 # python stats_downloads.py
+
+# HTML bloky [data-testid="design"] pro každou pozici (Print + Embroidery), jedna barva:
+# python c2o_download_design_snippets.py --products product-urls-c2o.txt --out downloads --headed
+# python c2o_download_design_snippets.py --products product-urls-c2o.txt --out downloads --headed --limit 1
+# Vždy znovu stáhnout i hotové: --no-skip-complete

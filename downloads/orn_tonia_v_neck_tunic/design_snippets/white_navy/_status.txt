@@ -1,0 +1,5 @@
+status=partial
+print_saved=0
+print_total=65
+embroidery_saved=0
+embroidery_total=65

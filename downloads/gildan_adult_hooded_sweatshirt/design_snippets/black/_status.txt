@@ -1,0 +1,5 @@
+status=all
+print_saved=10
+print_total=10
+embroidery_saved=10
+embroidery_total=10
